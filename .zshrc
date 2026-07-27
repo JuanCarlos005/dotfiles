@@ -77,16 +77,3 @@ alias zshconfig="vim ~/.zshrc"
 
 alias dot="cd ~/Downloads/DotFile"
 
-
-
-
-
-
-
-
-
-
-
-
-
-
