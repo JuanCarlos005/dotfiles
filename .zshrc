@@ -45,8 +45,8 @@ alias lah="eza -lah --icons"
 ######################################
 ############# NAVEGAÇÃO ##############
 ######################################
-alias ..="cd .."
-alias ...="cd ../.."
+alias .="cd .."
+alias ..="cd ../.."
 alias ...="cd ../../.."
 alias ~="cd ~"
 
@@ -73,7 +73,7 @@ alias gs="git status"
 alias dkrLs="sudo docker container ls"
 alias dkrIm="sudo docker image ls"
 alias dkrSt="sudo docker stats"
-
+alias dps="sudo docker ps --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}'"
 
 ##################################
 ########### UTILIDADES ###########

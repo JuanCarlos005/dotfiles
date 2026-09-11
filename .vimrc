@@ -57,4 +57,26 @@ hi Comment cterm=italic gui=italic
 hi Vertsplit ctermbg=NONE guibg=NONE ctermfg=7 guifg=#c1c2d0
 hi Visual guifg=NONE guibg=#303140
 
+" Salvar
+nnoremap <C-s> :w <CR>
 
+" Salvar e sair
+nnoremap <C-q> :wq<CR>
+
+" Salvar sem sair
+nnoremap <leader>q :q!<CR>
+
+" Limpar destaque de busca
+nnoremap <leader>h :nohlsearch<CR>
+
+" Faz o ESC funcionar com o "jk" rapidamente. 
+inoremap jk <Esc>
+
+" Abre o explorador de arquivos
+let mapleader = " "
+nnoremap <leader>e :Explore <CR>
+
+
+" Deletar sem sobrescrever o clipboard
+nnoremap <leader>d "_d
+vnoremap <leader>d "_d
